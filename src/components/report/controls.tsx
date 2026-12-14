@@ -244,10 +244,10 @@ function About({ footer = false }: { footer?: boolean }) {
         <section className="prose" aria-label="Methodology" tabIndex={0}>
           <h3>What’s included</h3>
           <p>
-            Only turns labeled <code>gpt-6.3-astra</code> in active and archived
-            Codex transcripts, starting with the first match on Friday. Chats
-            with or without a project qualify. Each conversation counts once per
-            selected period, even if it spans multiple days or models.
+            The report combines active and archived Codex chats with Pi CLI
+            sessions for <code>gpt-6.3-astra</code>. Chats with or without a
+            project qualify. Each conversation counts once per selected period,
+            even if it spans multiple days or models.
           </p>
           <h3>How activity is counted</h3>
           <p>
@@ -264,7 +264,10 @@ function About({ footer = false }: { footer?: boolean }) {
           </p>
           <p>
             Tool calls include recorded results and direct agent interactions.
-            Wrapper calls, repeated history and status updates are excluded.
+            In Pi CLI, each user message starts a turn. Only matching model
+            responses and their tool results count. Nested tools count once. Pi
+            shell runs appear under <code>exec_command</code> and are excluded
+            from exit rates because Pi omits exit codes.
           </p>
           <p>
             Charts use hourly buckets in New York time. Turns are counted when

@@ -24,6 +24,9 @@ const blocked = [process.cwd(), homedir()]
   ])
 blocked.push(
   "CODEX_HOME",
+  "PI_CODING_AGENT_DIR",
+  "nestedCalls",
+  "toolCallId",
   "archived_sessions",
   "last_token_usage",
   "session_meta",

@@ -514,3 +514,258 @@ pnpm test && ./private-tool`,
     })
   })
 })
+
+test("merges only Astra Pi responses and matched results, without exposing transcript values", async () => {
+  const tmp = await mkdtemp(join(tmpdir(), "pi-report-"))
+  try {
+    const pi = join(tmp, "pi")
+    const dir = join(pi, "sessions", "private-project")
+    await mkdir(dir, { recursive: true })
+    await mkdir(join(tmp, "sessions"))
+    await writeFile(
+      join(tmp, "sessions", "chat.jsonl"),
+      [session, context(), command("ls")]
+        .map((x) => JSON.stringify(x))
+        .join("\n")
+    )
+    const message = (id: string, role: string, fields: object = {}) => ({
+      type: "message",
+      id,
+      message: { role, ...fields },
+    })
+    const usage = {
+      input: 10,
+      cacheRead: 20,
+      cacheWrite: 5,
+      output: 6,
+      reasoning: 2,
+      totalTokens: 41,
+    }
+    const call = (id: string, name: string, args: object = {}) => ({
+      type: "toolCall",
+      id,
+      name,
+      arguments: args,
+    })
+    const calls = [
+      {
+        ...call("nested", "bash", {
+          command: "git status private-argument | head",
+        }),
+        status: "ok",
+      },
+      { ...call("nested2", "private-plugin"), status: "error" },
+    ]
+    const entries = [
+      { type: "session", id: "secret-session-id", cwd: "private-project" },
+      message("a", "user", { content: "private-prompt" }),
+      message("b", "assistant", {
+        model: "other",
+        usage,
+        content: [call("ignored", "bash", { command: "pwd" })],
+      }),
+      message("c", "assistant", {
+        model,
+        usage,
+        content: [
+          call("wrapper", "private-wrapper"),
+          call("edit", "edit", { path: "private-file.ts" }),
+        ],
+      }),
+      message("d", "toolResult", { toolCallId: "ignored" }),
+      message("e", "toolResult", {
+        toolCallId: "wrapper",
+        nestedCalls: { calls },
+        details: { calls },
+      }),
+      message("f", "toolResult", {
+        toolCallId: "edit",
+        isError: false,
+        details: { patch: "@@ -1 +1 @@\n-private-old\n+private-new" },
+      }),
+      message("g", "assistant", { model, usage, stopReason: "stop" }),
+      message("h", "user"),
+      message("i", "assistant", { model: "other", usage }),
+      {
+        ...message("j", "assistant", { model, usage }),
+        timestamp: "2026-12-13T12:00:00Z",
+      },
+    ]
+    const lines = entries
+      .map((entry) => JSON.stringify({ timestamp: stamp, ...entry }))
+      .join("\n")
+    for (const file of ["a", "b"])
+      await writeFile(join(dir, file + ".jsonl"), lines)
+    const { report: combined } = await collect(
+      tmp,
+      Date.parse(stamp) + 1000,
+      pi
+    )
+    const w = combined.weekend
+    expect(w).toMatchObject({
+      sessions: 2,
+      turns: 2,
+      completed: 1,
+      tokens: {
+        input: 70,
+        cached: 40,
+        written: 10,
+        output: 12,
+        reasoning: 4,
+        requests: 2,
+      },
+      tools: {
+        exec_command: { count: 2, measured: 1 },
+        other: { count: 1, failed: 1 },
+        edit: { count: 1 },
+      },
+      changes: {
+        update: 1,
+        insertions: 1,
+        removals: 1,
+        languages: { TypeScript: 1 },
+      },
+      actions: { "git status": 1 },
+    })
+    expect(Object.keys(w.commands).sort()).toEqual(["git", "head", "ls"])
+    expect(serializeSnapshot(combined)).not.toMatch(/private-|secret-session/)
+    await writeFile(join(dir, "bad.jsonl"), '{"private-secret":\n')
+    await expect(collect(tmp, Date.parse(stamp) + 1000, pi)).rejects.toThrow(
+      "Invalid transcript record"
+    )
+  } finally {
+    await rm(tmp, { recursive: true, force: true })
+  }
+})
+
+test("Pi counts shared fork history once and keeps new activity across midnight", async () => {
+  const tmp = await mkdtemp(join(tmpdir(), "pi-fork-"))
+  try {
+    const dir = join(tmp, "sessions")
+    await mkdir(dir)
+    const before = "2026-12-12T04:59:58Z"
+    const after = "2026-12-12T05:00:01Z"
+    const usage = { input: 10, output: 2, totalTokens: 12 }
+    const bash = (id: string, script: string) => ({
+      id,
+      type: "toolCall",
+      name: "bash",
+      arguments: { command: script },
+    })
+    const message = (
+      id: string,
+      parentId: string | null,
+      role: string,
+      fields: object = {},
+      timestamp = after
+    ) => ({
+      type: "message",
+      id,
+      parentId,
+      timestamp,
+      message: { role, ...fields },
+    })
+    const shared = [
+      message("u", null, "user", {}, before),
+      message(
+        "a",
+        "u",
+        "assistant",
+        {
+          model,
+          usage,
+          stopReason: "toolUse",
+          content: [bash("run", "git status")],
+        },
+        before
+      ),
+      message("r", "a", "toolResult", { toolCallId: "run" }),
+      message("done", "r", "assistant", { model, usage, stopReason: "stop" }),
+    ]
+    const save = (file: string, entries: object[]) =>
+      writeFile(
+        join(dir, file),
+        entries.map((entry) => JSON.stringify(entry)).join("\n")
+      )
+    await save("z-parent.jsonl", [
+      { type: "session", id: "parent", timestamp: before },
+      ...shared,
+    ])
+    await save("b-copy.jsonl", [
+      {
+        type: "session",
+        id: "copy",
+        timestamp: after,
+        parentSession: join(dir, "z-parent.jsonl"),
+      },
+      ...shared,
+    ])
+    await save("a-child.jsonl", [
+      {
+        type: "session",
+        id: "child",
+        timestamp: after,
+        parentSession: join(dir, "z-parent.jsonl"),
+      },
+      ...shared,
+      message("u2", "done", "user"),
+      message("cut", "u2", "assistant", {
+        model,
+        usage,
+        stopReason: "length",
+        content: [bash("skip", "pwd")],
+      }),
+      message("rejected", "cut", "toolResult", {
+        toolCallId: "skip",
+        isError: true,
+      }),
+      message("retry", "rejected", "assistant", {
+        model,
+        usage,
+        stopReason: "toolUse",
+        content: [{ type: "toolCall", name: "wrapper", id: "batch" }],
+      }),
+      message("result", "retry", "toolResult", {
+        toolCallId: "batch",
+        nestedCalls: {
+          calls: [
+            { ...bash("first", "ls"), status: "ok" },
+            { ...bash("second", "whoami"), status: "unfinished" },
+          ],
+        },
+      }),
+      message("abort", "result", "assistant", { model, stopReason: "aborted" }),
+    ])
+    const { report: r } = await collect(
+      join(tmp, "missing"),
+      Date.parse(after) + 1000,
+      tmp
+    )
+    expect(r.weekend).toMatchObject({
+      sessions: 2,
+      turns: 2,
+      completed: 1,
+      interrupted: 1,
+      durationMedian: 3000,
+      tokens: { requests: 4, input: 40, output: 8 },
+      tools: { exec_command: { count: 2 } },
+    })
+    expect(Object.keys(r.weekend.commands).sort()).toEqual(["git", "ls"])
+    expect(r.friday).toMatchObject({
+      turns: 1,
+      completed: 1,
+      tokens: { requests: 1 },
+      tools: {},
+    })
+    expect(r.saturday).toMatchObject({
+      turns: 1,
+      interrupted: 1,
+      tokens: { requests: 3 },
+      commands: { git: { count: 1 }, ls: { count: 1 } },
+    })
+    expect(r.hours[23]).toMatchObject({ turns: 1, commands: 0, tokens: 12 })
+    expect(r.hours[24]).toMatchObject({ turns: 1, commands: 2, tokens: 36 })
+  } finally {
+    await rm(tmp, { recursive: true, force: true })
+  }
+})

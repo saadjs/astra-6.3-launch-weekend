@@ -70,6 +70,9 @@ test("only publishes reviewed static files, generated assets and the intended Wo
     await writeFile(config, JSON.stringify(expected))
     for (const marker of [
       "session_meta",
+      "PI_CODING_AGENT_DIR",
+      "nestedCalls",
+      "toolCallId",
       process.cwd(),
       "ghp_" + "x".repeat(36),
     ]) {

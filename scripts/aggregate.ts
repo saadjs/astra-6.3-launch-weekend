@@ -28,7 +28,8 @@ interface Turn {
   agent: boolean
   hour: number
 }
-interface Item {
+export interface Item {
+  operation?: "read" | "edit" | "write" | "other"
   id: string
   type: string
   server?: string
@@ -459,10 +460,34 @@ export class Aggregator {
         if (failed === false)
           for (const bucket of groups) tallyChanges(bucket, item)
         break
+      case "PiTool": {
+        const op = item.operation
+        record(
+          "tools",
+          op === "read" || op === "write" || op === "edit" ? op : "other",
+          failed
+        )
+        if (item.operation === "edit" && failed === false)
+          for (const bucket of groups) tallyChanges(bucket, item)
+        break
+      }
       case "ImageView":
         record("tools", "view_image")
         break
     }
+  }
+
+  request(turn: string, id: string, timestamp: string, usage: TokenUsage) {
+    if (!this.turns.has(this.session + "\0" + turn)) return
+    const key = "request:" + this.session + "\0" + id
+    if (this.usageUpdates.has(key)) return
+    this.usageUpdates.set(key, {
+      session: this.session,
+      time: Date.parse(timestamp),
+      hour: hourOf(timestamp),
+      usage,
+      includesReasoning: true,
+    })
   }
 
   private tallyUsage() {

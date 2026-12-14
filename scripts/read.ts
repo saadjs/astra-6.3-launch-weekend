@@ -1,6 +1,7 @@
 import { existsSync, createReadStream } from "node:fs"
 import { readdir, stat } from "node:fs/promises"
 import { join } from "node:path"
+import { PiHistory, PiSession, type PiEntry } from "./pi"
 import { Aggregator, type RecordLine } from "./aggregate"
 
 async function* listFiles(dir: string): AsyncGenerator<string> {
@@ -46,33 +47,48 @@ function parseRecord(line: string): RecordLine | null {
   return x as RecordLine
 }
 
-export async function collect(source: string, generatedAt = Date.now()) {
+export async function collect(
+  source: string,
+  generatedAt = Date.now(),
+  piHome?: string
+) {
   const aggregator = new Aggregator()
-  const files: { file: string; size: number; active: boolean }[] = []
-  for (const name of ["sessions", "archived_sessions"]) {
-    const dir = join(source, name)
+  const history = new PiHistory()
+  const files: { file: string; size: number; active: boolean; pi: boolean }[] =
+    []
+  for (const [home, name, pi] of [
+    [source, "sessions", false],
+    [source, "archived_sessions", false],
+    [piHome, "sessions", true],
+  ] as const) {
+    if (!home) continue
+    const dir = join(home, name)
     if (!existsSync(dir)) continue
     for await (const file of listFiles(dir)) {
       const { size } = await stat(file)
-      if (size) files.push({ file, size, active: name === "sessions" })
+      if (size) files.push({ file, size, pi, active: name === "sessions" })
     }
   }
 
   let incomplete = 0
   for (const indexing of [true, false]) {
-    for (const { file, size, active } of files) {
+    for (const { file, size, active, pi } of files) {
+      history.reset()
       aggregator.reset()
+      const session =
+        pi && !indexing ? new PiSession(aggregator, history) : undefined
       const lines = records(file, size)
       for await (const { line, tail } of lines) {
         if (
           indexing &&
+          !pi &&
           !line.includes('"session_meta"') &&
           !line.includes('"turn_context"')
         )
           continue
-        let entry: RecordLine | null
+        let entry: RecordLine | PiEntry | null
         try {
-          entry = parseRecord(line)
+          entry = pi ? JSON.parse(line) : parseRecord(line)
         } catch {
           // Only an active file's final, unterminated line can still be in progress.
           if (!active || !tail)
@@ -86,8 +102,10 @@ export async function collect(source: string, generatedAt = Date.now()) {
         if (!entry) continue
         const time = Date.parse(entry.timestamp)
         if (!Number.isFinite(time) || time >= generatedAt) continue
-        if (indexing) aggregator.index(entry)
-        else aggregator.consume(entry)
+        if (pi && indexing) history.index(entry as PiEntry)
+        else if (session) session.consume(entry as PiEntry)
+        else if (indexing) aggregator.index(entry as RecordLine)
+        else aggregator.consume(entry as RecordLine)
       }
     }
   }

@@ -1,77 +1,77 @@
 {
-  "generatedAt": 1797210894653,
+  "generatedAt": 1797217915622,
   "weekend": {
-    "sessions": 61,
-    "turns": 325,
-    "agentTurns": 100,
-    "completed": 319,
+    "sessions": 73,
+    "turns": 392,
+    "agentTurns": 101,
+    "completed": 384,
     "interrupted": 5,
-    "durationMedian": 100052,
-    "durationP90": 877131,
+    "durationMedian": 76632,
+    "durationP90": 694065,
     "latencyMedian": 2256,
     "commands": {
       "pwd": {
-        "count": 79,
-        "sessions": 29,
-        "turns": 69,
+        "count": 89,
+        "sessions": 36,
+        "turns": 79,
         "failed": 14,
-        "measured": 79
+        "measured": 82
       },
       "ls": {
-        "count": 1783,
-        "sessions": 52,
-        "turns": 169,
-        "failed": 136,
-        "measured": 1783
+        "count": 1932,
+        "sessions": 62,
+        "turns": 192,
+        "failed": 140,
+        "measured": 1891
       },
       "xcrun": {
-        "count": 201,
-        "sessions": 9,
-        "turns": 10,
-        "failed": 27,
-        "measured": 201
+        "count": 239,
+        "sessions": 10,
+        "turns": 11,
+        "failed": 28,
+        "measured": 239
       },
       "cat": {
-        "count": 4138,
-        "sessions": 50,
-        "turns": 202,
-        "failed": 189,
-        "measured": 4138
+        "count": 4377,
+        "sessions": 55,
+        "turns": 212,
+        "failed": 195,
+        "measured": 4377
       },
       "grep": {
-        "count": 850,
-        "sessions": 48,
-        "turns": 123,
+        "count": 954,
+        "sessions": 56,
+        "turns": 148,
         "failed": 65,
-        "measured": 850
+        "measured": 897
       },
       "which": {
-        "count": 156,
-        "sessions": 32,
-        "turns": 51,
-        "failed": 37,
-        "measured": 156
+        "count": 184,
+        "sessions": 40,
+        "turns": 60,
+        "failed": 38,
+        "measured": 176
       },
       "xcodebuild": {
-        "count": 29,
-        "sessions": 5,
-        "turns": 5,
+        "count": 45,
+        "sessions": 6,
+        "turns": 6,
         "failed": 6,
-        "measured": 29
+        "measured": 45
       },
       "find": {
-        "count": 116,
-        "sessions": 31,
-        "turns": 50,
+        "count": 127,
+        "sessions": 37,
+        "turns": 56,
         "failed": 3,
-        "measured": 116
+        "measured": 123
       },
       "head": {
-        "count": 2707,
-        "sessions": 54,
-        "turns": 199,
-        "failed": 115,
-        "measured": 2707
+        "count": 3105,
+        "sessions": 64,
+        "turns": 233,
+        "failed": 124,
+        "measured": 3043
       },
       "open": {
         "count": 7,
@@ -88,32 +88,32 @@
         "measured": 1
       },
       "sips": {
-        "count": 238,
-        "sessions": 12,
-        "turns": 22,
-        "failed": 2,
-        "measured": 238
+        "count": 264,
+        "sessions": 14,
+        "turns": 24,
+        "failed": 3,
+        "measured": 264
       },
       "mkdir": {
-        "count": 123,
-        "sessions": 27,
-        "turns": 58,
+        "count": 124,
+        "sessions": 28,
+        "turns": 59,
         "failed": 9,
         "measured": 123
       },
       "cp": {
-        "count": 172,
-        "sessions": 21,
-        "turns": 34,
+        "count": 188,
+        "sessions": 25,
+        "turns": 39,
         "failed": 5,
-        "measured": 172
+        "measured": 187
       },
       "other": {
-        "count": 793,
-        "sessions": 30,
-        "turns": 67,
-        "failed": 105,
-        "measured": 793
+        "count": 1161,
+        "sessions": 38,
+        "turns": 92,
+        "failed": 133,
+        "measured": 1088
       },
       "osascript": {
         "count": 4,
@@ -123,9 +123,9 @@
         "measured": 4
       },
       "mv": {
-        "count": 35,
-        "sessions": 14,
-        "turns": 16,
+        "count": 36,
+        "sessions": 15,
+        "turns": 17,
         "failed": 4,
         "measured": 35
       },
@@ -137,25 +137,25 @@
         "measured": 16
       },
       "sed": {
-        "count": 1610,
-        "sessions": 47,
-        "turns": 174,
+        "count": 1698,
+        "sessions": 51,
+        "turns": 182,
         "failed": 56,
-        "measured": 1610
+        "measured": 1698
       },
       "du": {
-        "count": 148,
-        "sessions": 26,
-        "turns": 40,
+        "count": 152,
+        "sessions": 29,
+        "turns": 43,
         "failed": 5,
-        "measured": 148
+        "measured": 152
       },
       "wc": {
-        "count": 191,
-        "sessions": 30,
-        "turns": 68,
+        "count": 211,
+        "sessions": 37,
+        "turns": 77,
         "failed": 7,
-        "measured": 191
+        "measured": 205
       },
       "zip": {
         "count": 8,
@@ -165,25 +165,25 @@
         "measured": 8
       },
       "tail": {
-        "count": 1751,
-        "sessions": 42,
-        "turns": 122,
-        "failed": 101,
-        "measured": 1751
+        "count": 1833,
+        "sessions": 50,
+        "turns": 138,
+        "failed": 104,
+        "measured": 1818
       },
       "cut": {
-        "count": 641,
-        "sessions": 34,
-        "turns": 67,
+        "count": 669,
+        "sessions": 40,
+        "turns": 78,
         "failed": 49,
-        "measured": 641
+        "measured": 659
       },
       "sort": {
-        "count": 62,
-        "sessions": 22,
-        "turns": 33,
+        "count": 63,
+        "sessions": 23,
+        "turns": 34,
         "failed": 2,
-        "measured": 62
+        "measured": 63
       },
       "uniq": {
         "count": 16,
@@ -207,88 +207,88 @@
         "measured": 2
       },
       "echo": {
-        "count": 179,
-        "sessions": 27,
-        "turns": 48,
+        "count": 192,
+        "sessions": 33,
+        "turns": 58,
         "failed": 17,
-        "measured": 179
+        "measured": 183
       },
       "awk": {
-        "count": 62,
-        "sessions": 15,
-        "turns": 24,
-        "failed": 3,
-        "measured": 62
+        "count": 147,
+        "sessions": 16,
+        "turns": 25,
+        "failed": 8,
+        "measured": 147
       },
       "true": {
-        "count": 86,
-        "sessions": 19,
-        "turns": 41,
+        "count": 91,
+        "sessions": 23,
+        "turns": 46,
         "failed": 1,
-        "measured": 86
+        "measured": 88
       },
       "git": {
-        "count": 1530,
-        "sessions": 42,
-        "turns": 136,
-        "failed": 106,
-        "measured": 1530
+        "count": 1793,
+        "sessions": 52,
+        "turns": 159,
+        "failed": 109,
+        "measured": 1720
       },
       "rg": {
-        "count": 1302,
-        "sessions": 43,
-        "turns": 166,
-        "failed": 89,
-        "measured": 1302
+        "count": 1499,
+        "sessions": 53,
+        "turns": 201,
+        "failed": 91,
+        "measured": 1416
       },
       "node": {
-        "count": 2043,
-        "sessions": 38,
-        "turns": 154,
-        "failed": 198,
-        "measured": 2043
+        "count": 2136,
+        "sessions": 45,
+        "turns": 172,
+        "failed": 201,
+        "measured": 2119
       },
       "npm": {
-        "count": 1123,
-        "sessions": 27,
-        "turns": 90,
+        "count": 1195,
+        "sessions": 32,
+        "turns": 100,
         "failed": 212,
-        "measured": 1123
+        "measured": 1137
       },
       "command": {
-        "count": 100,
-        "sessions": 17,
-        "turns": 29,
+        "count": 104,
+        "sessions": 18,
+        "turns": 30,
         "failed": 14,
-        "measured": 100
+        "measured": 104
       },
       "xargs": {
-        "count": 12,
-        "sessions": 8,
-        "turns": 10,
+        "count": 14,
+        "sessions": 10,
+        "turns": 12,
         "failed": 1,
         "measured": 12
       },
       "tsc": {
-        "count": 61,
-        "sessions": 9,
-        "turns": 22,
+        "count": 65,
+        "sessions": 11,
+        "turns": 24,
         "failed": 17,
-        "measured": 61
+        "measured": 65
       },
       "python3": {
-        "count": 805,
-        "sessions": 35,
-        "turns": 108,
+        "count": 844,
+        "sessions": 41,
+        "turns": 117,
         "failed": 42,
-        "measured": 805
+        "measured": 822
       },
       "prettier": {
-        "count": 155,
+        "count": 156,
         "sessions": 14,
-        "turns": 55,
+        "turns": 56,
         "failed": 18,
-        "measured": 155
+        "measured": 156
       },
       "eslint": {
         "count": 19,
@@ -298,11 +298,11 @@
         "measured": 19
       },
       "ffmpeg": {
-        "count": 255,
-        "sessions": 12,
-        "turns": 17,
+        "count": 277,
+        "sessions": 14,
+        "turns": 19,
         "failed": 5,
-        "measured": 255
+        "measured": 277
       },
       "env": {
         "count": 12,
@@ -312,109 +312,109 @@
         "measured": 12
       },
       "file": {
-        "count": 26,
-        "sessions": 12,
-        "turns": 17,
+        "count": 28,
+        "sessions": 14,
+        "turns": 19,
         "failed": 2,
-        "measured": 26
+        "measured": 27
       },
       "ffprobe": {
-        "count": 54,
-        "sessions": 13,
-        "turns": 16,
+        "count": 66,
+        "sessions": 15,
+        "turns": 18,
         "failed": 4,
-        "measured": 54
+        "measured": 66
       },
       "curl": {
-        "count": 237,
-        "sessions": 25,
-        "turns": 62,
-        "failed": 25,
-        "measured": 237
+        "count": 294,
+        "sessions": 30,
+        "turns": 72,
+        "failed": 26,
+        "measured": 256
       },
       "rm": {
-        "count": 18,
-        "sessions": 9,
-        "turns": 15,
+        "count": 23,
+        "sessions": 11,
+        "turns": 19,
         "failed": 5,
         "measured": 18
       },
       "gh": {
-        "count": 149,
-        "sessions": 19,
-        "turns": 36,
-        "failed": 29,
-        "measured": 149
+        "count": 174,
+        "sessions": 28,
+        "turns": 47,
+        "failed": 33,
+        "measured": 167
       },
       "printf": {
-        "count": 38,
-        "sessions": 14,
-        "turns": 22,
+        "count": 44,
+        "sessions": 17,
+        "turns": 27,
         "failed": 3,
-        "measured": 38
+        "measured": 40
       },
       "wait": {
-        "count": 41,
-        "sessions": 3,
-        "turns": 5,
+        "count": 43,
+        "sessions": 5,
+        "turns": 7,
         "failed": 2,
-        "measured": 41
+        "measured": 42
       },
       "lsof": {
-        "count": 83,
-        "sessions": 12,
-        "turns": 29,
+        "count": 102,
+        "sessions": 13,
+        "turns": 32,
         "failed": 7,
-        "measured": 83
+        "measured": 102
       },
       "ps": {
-        "count": 38,
-        "sessions": 11,
-        "turns": 14,
+        "count": 50,
+        "sessions": 14,
+        "turns": 18,
         "failed": 5,
-        "measured": 38
+        "measured": 41
       },
       "kill": {
-        "count": 30,
-        "sessions": 10,
-        "turns": 19,
+        "count": 39,
+        "sessions": 13,
+        "turns": 24,
         "failed": 14,
-        "measured": 30
+        "measured": 35
       },
       "sleep": {
-        "count": 8,
-        "sessions": 5,
-        "turns": 6,
-        "failed": 4,
-        "measured": 8
+        "count": 66,
+        "sessions": 9,
+        "turns": 18,
+        "failed": 6,
+        "measured": 33
       },
       "nl": {
-        "count": 228,
-        "sessions": 12,
-        "turns": 31,
+        "count": 230,
+        "sessions": 14,
+        "turns": 33,
         "failed": 2,
-        "measured": 228
+        "measured": 230
       },
       "ln": {
-        "count": 3,
-        "sessions": 2,
-        "turns": 2,
+        "count": 5,
+        "sessions": 4,
+        "turns": 4,
         "failed": 1,
-        "measured": 3
+        "measured": 4
       },
       "cd": {
-        "count": 590,
-        "sessions": 24,
-        "turns": 41,
-        "failed": 48,
-        "measured": 590
+        "count": 684,
+        "sessions": 32,
+        "turns": 65,
+        "failed": 49,
+        "measured": 611
       },
       "vitest": {
-        "count": 12,
-        "sessions": 4,
-        "turns": 5,
-        "failed": 4,
-        "measured": 12
+        "count": 14,
+        "sessions": 5,
+        "turns": 6,
+        "failed": 5,
+        "measured": 14
       },
       "npx": {
         "count": 142,
@@ -438,25 +438,25 @@
         "measured": 16
       },
       "test": {
-        "count": 58,
-        "sessions": 14,
-        "turns": 23,
+        "count": 61,
+        "sessions": 16,
+        "turns": 25,
         "failed": 5,
         "measured": 58
       },
       "diff": {
-        "count": 15,
-        "sessions": 4,
-        "turns": 8,
-        "failed": 1,
-        "measured": 15
+        "count": 19,
+        "sessions": 5,
+        "turns": 9,
+        "failed": 2,
+        "measured": 19
       },
       "tar": {
-        "count": 7,
-        "sessions": 3,
-        "turns": 6,
+        "count": 12,
+        "sessions": 5,
+        "turns": 8,
         "failed": 0,
-        "measured": 7
+        "measured": 9
       },
       "type": {
         "count": 1,
@@ -487,18 +487,18 @@
         "measured": 105
       },
       "shasum": {
-        "count": 42,
-        "sessions": 10,
-        "turns": 12,
+        "count": 50,
+        "sessions": 14,
+        "turns": 17,
         "failed": 2,
-        "measured": 42
+        "measured": 45
       },
       "docker": {
-        "count": 3,
-        "sessions": 1,
-        "turns": 1,
-        "failed": 0,
-        "measured": 3
+        "count": 23,
+        "sessions": 2,
+        "turns": 2,
+        "failed": 3,
+        "measured": 23
       },
       "tee": {
         "count": 19,
@@ -522,11 +522,11 @@
         "measured": 202
       },
       "bash": {
-        "count": 15,
-        "sessions": 1,
-        "turns": 1,
-        "failed": 0,
-        "measured": 15
+        "count": 17,
+        "sessions": 2,
+        "turns": 2,
+        "failed": 1,
+        "measured": 17
       },
       "zsh": {
         "count": 7,
@@ -550,25 +550,25 @@
         "measured": 4
       },
       "cmp": {
-        "count": 35,
-        "sessions": 9,
-        "turns": 18,
+        "count": 36,
+        "sessions": 10,
+        "turns": 19,
         "failed": 2,
-        "measured": 35
+        "measured": 36
       },
       "strings": {
-        "count": 4,
-        "sessions": 3,
-        "turns": 3,
+        "count": 5,
+        "sessions": 4,
+        "turns": 4,
         "failed": 0,
-        "measured": 4
+        "measured": 5
       },
       "cf": {
-        "count": 291,
+        "count": 302,
         "sessions": 9,
-        "turns": 13,
+        "turns": 14,
         "failed": 22,
-        "measured": 291
+        "measured": 302
       },
       "dig": {
         "count": 22,
@@ -576,13 +576,6 @@
         "turns": 9,
         "failed": 1,
         "measured": 22
-      },
-      "date": {
-        "count": 25,
-        "sessions": 6,
-        "turns": 7,
-        "failed": 1,
-        "measured": 25
       },
       "tsx": {
         "count": 4,
@@ -592,11 +585,46 @@
         "measured": 4
       },
       "playwright": {
-        "count": 4,
+        "count": 6,
         "sessions": 2,
-        "turns": 2,
+        "turns": 3,
         "failed": 0,
+        "measured": 6
+      },
+      "pnpm": {
+        "count": 287,
+        "sessions": 16,
+        "turns": 29,
+        "failed": 63,
+        "measured": 254
+      },
+      "vite": {
+        "count": 4,
+        "sessions": 3,
+        "turns": 3,
+        "failed": 1,
         "measured": 4
+      },
+      "make": {
+        "count": 1,
+        "sessions": 1,
+        "turns": 1,
+        "failed": 0,
+        "measured": 1
+      },
+      "jq": {
+        "count": 244,
+        "sessions": 7,
+        "turns": 9,
+        "failed": 17,
+        "measured": 244
+      },
+      "date": {
+        "count": 29,
+        "sessions": 10,
+        "turns": 11,
+        "failed": 1,
+        "measured": 26
       },
       "source": {
         "count": 38,
@@ -611,27 +639,6 @@
         "turns": 2,
         "failed": 0,
         "measured": 9
-      },
-      "jq": {
-        "count": 92,
-        "sessions": 6,
-        "turns": 8,
-        "failed": 9,
-        "measured": 92
-      },
-      "pnpm": {
-        "count": 211,
-        "sessions": 8,
-        "turns": 14,
-        "failed": 55,
-        "measured": 211
-      },
-      "vite": {
-        "count": 3,
-        "sessions": 2,
-        "turns": 2,
-        "failed": 0,
-        "measured": 3
       },
       "ssh": {
         "count": 6,
@@ -648,9 +655,9 @@
         "measured": 39
       },
       "perl": {
-        "count": 13,
-        "sessions": 1,
-        "turns": 2,
+        "count": 15,
+        "sessions": 2,
+        "turns": 3,
         "failed": 0,
         "measured": 13
       },
@@ -669,9 +676,9 @@
         "measured": 3
       },
       "pgrep": {
-        "count": 2,
-        "sessions": 2,
-        "turns": 2,
+        "count": 3,
+        "sessions": 3,
+        "turns": 3,
         "failed": 0,
         "measured": 2
       },
@@ -695,109 +702,128 @@
         "turns": 1,
         "failed": 1,
         "measured": 2
+      },
+      "realpath": {
+        "count": 1,
+        "sessions": 1,
+        "turns": 1,
+        "failed": 0,
+        "measured": 0
+      },
+      "readlink": {
+        "count": 2,
+        "sessions": 1,
+        "turns": 2,
+        "failed": 0,
+        "measured": 0
       }
     },
     "actions": {
-      "git status": 452,
-      "git remote": 106,
-      "git diff": 474,
-      "git log": 81,
-      "git branch": 40,
-      "npm run": 687,
-      "npm test": 248,
-      "git show": 15,
-      "gh pr": 18,
-      "git rev-parse": 64,
-      "git add": 33,
-      "git commit": 31,
+      "git status": 530,
+      "git remote": 117,
+      "git diff": 556,
+      "git log": 97,
+      "git branch": 42,
+      "npm run": 699,
+      "npm test": 253,
+      "git show": 22,
+      "gh pr": 28,
+      "git rev-parse": 73,
+      "git add": 42,
+      "git commit": 40,
       "gh auth": 6,
-      "gh api": 101,
-      "gh repo": 20,
-      "git push": 31,
-      "npm view": 37,
+      "gh api": 112,
+      "gh repo": 24,
+      "git push": 42,
+      "npm view": 63,
       "npx shadcn": 28,
-      "npm install": 37,
+      "npm install": 38,
       "npx tsc": 42,
       "npm list": 3,
       "npx prettier": 37,
       "npm ci": 7,
       "npx wrangler": 14,
-      "git fetch": 6,
+      "git fetch": 9,
       "npx eslint": 16,
       "npm exec": 3,
       "git grep": 10,
       "npm start": 1,
       "npm uninstall": 4,
-      "git config": 26,
-      "cf deploy": 25,
+      "git config": 34,
+      "cf deploy": 28,
+      "pnpm run": 27,
+      "pnpm exec": 90,
+      "pnpm lint": 28,
+      "pnpm format": 17,
+      "pnpm test": 31,
+      "docker ps": 3,
+      "docker compose": 4,
+      "docker exec": 9,
       "pnpm check": 2,
-      "pnpm run": 1,
       "git merge": 2,
       "git init": 8,
       "pnpm build": 28,
       "pnpm preview": 22,
-      "pnpm test": 27,
       "pnpm dev": 5,
-      "pnpm format": 16,
-      "pnpm lint": 26,
-      "pnpm exec": 67,
-      "git tag": 1,
+      "git tag": 2,
       "git clone": 2,
-      "git restore": 1
+      "git restore": 1,
+      "npm publish": 3,
+      "pnpm install": 2
     },
     "pairs": {
       "pwd": {
-        "ls": 71,
-        "git": 54,
-        "cat": 44
+        "ls": 78,
+        "git": 61,
+        "cat": 45
       },
       "ls": {
-        "head": 720,
-        "cat": 634,
-        "tail": 372
+        "head": 778,
+        "cat": 682,
+        "tail": 382
       },
       "xcrun": {
-        "grep": 26,
-        "tail": 26,
-        "head": 24
+        "grep": 29,
+        "xcodebuild": 28,
+        "head": 27
       },
       "cat": {
-        "head": 939,
-        "ls": 634,
-        "sed": 609
+        "head": 1013,
+        "ls": 682,
+        "sed": 658
       },
       "grep": {
-        "head": 435,
-        "ls": 288,
-        "cat": 248
+        "head": 470,
+        "ls": 309,
+        "cat": 268
       },
       "which": {
-        "ls": 95,
-        "head": 73,
-        "cat": 70
+        "ls": 112,
+        "head": 84,
+        "cat": 83
       },
       "xcodebuild": {
+        "xcrun": 28,
         "tail": 17,
-        "xcrun": 14,
         "cd": 13
       },
       "find": {
-        "head": 73,
-        "ls": 55,
-        "cat": 49
+        "head": 78,
+        "ls": 62,
+        "cat": 54
       },
       "head": {
-        "cat": 939,
-        "ls": 720,
-        "rg": 625
+        "cat": 1013,
+        "ls": 778,
+        "rg": 720
       },
       "open": {
         "xcrun": 3
       },
       "sips": {
+        "head": 31,
         "cd": 29,
-        "ls": 17,
-        "tail": 17
+        "jq": 25
       },
       "mkdir": {
         "cat": 64,
@@ -805,14 +831,14 @@
         "node": 32
       },
       "cp": {
-        "cat": 48,
-        "ls": 33,
-        "mkdir": 26
+        "cat": 50,
+        "ls": 36,
+        "sed": 28
       },
       "mv": {
         "ls": 12,
         "cat": 11,
-        "mkdir": 8
+        "mkdir": 9
       },
       "swift": {
         "xcrun": 6,
@@ -820,37 +846,37 @@
         "sed": 4
       },
       "sed": {
-        "cat": 609,
-        "head": 503,
-        "rg": 366
+        "cat": 658,
+        "head": 548,
+        "rg": 401
       },
       "du": {
-        "ls": 89,
-        "head": 66,
-        "cat": 58
+        "ls": 91,
+        "head": 67,
+        "cat": 60
       },
       "wc": {
-        "cat": 87,
-        "ls": 83,
-        "head": 79
+        "ls": 93,
+        "cat": 91,
+        "head": 86
       },
       "zip": {
         "ls": 4
       },
       "tail": {
-        "cat": 494,
-        "head": 489,
-        "ls": 372
+        "cat": 514,
+        "head": 511,
+        "ls": 382
       },
       "cut": {
-        "head": 290,
-        "tail": 272,
-        "rg": 158
+        "head": 304,
+        "tail": 282,
+        "rg": 169
       },
       "sort": {
         "head": 42,
-        "ls": 27,
-        "rg": 23
+        "ls": 28,
+        "rg": 24
       },
       "uniq": {
         "sort": 14,
@@ -863,49 +889,49 @@
         "cat": 8
       },
       "echo": {
-        "head": 50,
-        "tail": 40,
+        "head": 51,
+        "tail": 44,
         "cat": 37
       },
       "awk": {
-        "head": 21,
-        "sed": 21,
-        "ls": 19
+        "head": 87,
+        "jq": 65,
+        "sed": 21
       },
       "true": {
-        "ls": 44,
-        "git": 36,
-        "grep": 26
+        "ls": 45,
+        "git": 38,
+        "grep": 29
       },
       "git": {
-        "cat": 385,
-        "head": 356,
-        "ls": 277
+        "cat": 423,
+        "head": 409,
+        "ls": 321
       },
       "rg": {
-        "head": 625,
-        "cat": 494,
-        "sed": 366
+        "head": 720,
+        "cat": 553,
+        "sed": 401
       },
       "node": {
-        "cat": 355,
-        "tail": 185,
-        "head": 182
+        "cat": 366,
+        "head": 194,
+        "tail": 189
       },
       "npm": {
-        "tail": 224,
+        "tail": 228,
         "cat": 150,
-        "head": 134
+        "head": 142
       },
       "command": {
-        "ls": 40,
-        "cat": 29,
-        "head": 28
+        "ls": 42,
+        "cat": 31,
+        "head": 29
       },
       "xargs": {
-        "git": 5,
-        "grep": 5,
-        "head": 5
+        "head": 6,
+        "rg": 6,
+        "git": 5
       },
       "tsc": {
         "npm": 36,
@@ -913,9 +939,9 @@
         "python3": 21
       },
       "python3": {
-        "cat": 192,
-        "npm": 122,
-        "head": 119
+        "cat": 200,
+        "head": 130,
+        "npm": 122
       },
       "prettier": {
         "npm": 76,
@@ -928,9 +954,9 @@
         "npm": 6
       },
       "ffmpeg": {
-        "cd": 117,
+        "cd": 125,
         "base64": 96,
-        "ls": 57
+        "ls": 64
       },
       "env": {
         "cat": 3,
@@ -938,63 +964,63 @@
         "grep": 3
       },
       "file": {
-        "ls": 15,
-        "head": 13,
-        "cat": 11
+        "ls": 17,
+        "head": 14,
+        "cat": 12
       },
       "ffprobe": {
-        "ls": 28,
-        "ffmpeg": 27,
-        "cat": 19
+        "ls": 37,
+        "ffmpeg": 32,
+        "cat": 23
       },
       "curl": {
-        "head": 39,
-        "grep": 31,
-        "ls": 21
+        "head": 60,
+        "grep": 54,
+        "ls": 25
       },
       "gh": {
-        "git": 32,
-        "head": 20,
-        "grep": 15
+        "git": 41,
+        "head": 21,
+        "ls": 19
       },
       "printf": {
-        "cat": 13,
-        "ls": 13,
-        "git": 11
+        "cat": 14,
+        "ls": 14,
+        "git": 13
       },
       "wait": {
         "node": 20,
         "cut": 16,
-        "echo": 8
+        "echo": 9
       },
       "lsof": {
-        "ls": 22,
-        "cat": 21,
-        "node": 21
+        "cat": 28,
+        "ls": 27,
+        "head": 25
       },
       "kill": {
-        "grep": 6,
-        "node": 6,
-        "npm": 6
+        "grep": 9,
+        "ps": 9,
+        "npm": 7
       },
       "sleep": {
-        "cf": 3,
-        "jq": 3,
-        "kill": 3
+        "jq": 21,
+        "head": 18,
+        "grep": 13
       },
       "nl": {
-        "sed": 48,
+        "sed": 50,
         "cat": 23,
         "rg": 20
       },
       "ln": {
-        "cd": 3,
-        "cp": 3
+        "cd": 5,
+        "cp": 4
       },
       "cd": {
-        "tail": 166,
-        "head": 146,
-        "cat": 134
+        "tail": 179,
+        "head": 174,
+        "cat": 139
       },
       "vitest": {
         "tsc": 4,
@@ -1016,19 +1042,19 @@
         "head": 4
       },
       "test": {
-        "ls": 25,
+        "ls": 26,
         "head": 21,
-        "echo": 16
+        "echo": 17
       },
       "diff": {
+        "head": 6,
         "wc": 6,
-        "cut": 4,
-        "git": 4
+        "cut": 5
       },
       "tar": {
-        "git": 5,
-        "head": 4,
-        "cd": 3
+        "git": 6,
+        "head": 6,
+        "cd": 4
       },
       "wrangler": {
         "cf": 10,
@@ -1051,9 +1077,13 @@
         "ls": 10
       },
       "ps": {
-        "grep": 17,
-        "cut": 10,
-        "tail": 10
+        "grep": 25,
+        "cut": 12,
+        "tail": 11
+      },
+      "docker": {
+        "ls": 4,
+        "cat": 3
       },
       "tee": {
         "node": 13,
@@ -1089,16 +1119,17 @@
       },
       "cmp": {
         "echo": 10,
-        "git": 8,
+        "git": 9,
         "ls": 8
       },
       "strings": {
-        "head": 4,
-        "grep": 3
+        "head": 5,
+        "grep": 3,
+        "ls": 3
       },
       "cf": {
         "jq": 58,
-        "head": 45,
+        "head": 47,
         "tail": 42
       },
       "dig": {
@@ -1106,13 +1137,23 @@
         "cf": 6,
         "jq": 4
       },
-      "date": {
-        "ls": 19,
-        "tail": 13,
-        "head": 11
-      },
       "tsx": {
         "tail": 3
+      },
+      "pnpm": {
+        "git": 43,
+        "tail": 37,
+        "cut": 20
+      },
+      "jq": {
+        "head": 114,
+        "awk": 65,
+        "cf": 58
+      },
+      "date": {
+        "ls": 19,
+        "tail": 14,
+        "head": 11
       },
       "source": {
         "cd": 38,
@@ -1123,16 +1164,6 @@
         "cat": 5,
         "sed": 5,
         "cd": 3
-      },
-      "jq": {
-        "cf": 58,
-        "curl": 13,
-        "grep": 9
-      },
-      "pnpm": {
-        "git": 27,
-        "tail": 23,
-        "cut": 20
       },
       "vite": {
         "tail": 3
@@ -1147,16 +1178,16 @@
       },
       "perl": {
         "cat": 5,
-        "npm": 4
+        "npm": 5
       }
     },
     "tools": {
       "exec_command": {
-        "count": 7820,
-        "sessions": 56,
-        "turns": 263,
-        "failed": 620,
-        "measured": 7820
+        "count": 8525,
+        "sessions": 67,
+        "turns": 315,
+        "failed": 651,
+        "measured": 8350
       },
       "image_gen": {
         "count": 46,
@@ -1166,9 +1197,9 @@
         "measured": 46
       },
       "view_image": {
-        "count": 1591,
-        "sessions": 30,
-        "turns": 76,
+        "count": 1691,
+        "sessions": 33,
+        "turns": 82,
         "failed": 0,
         "measured": 0
       },
@@ -1194,32 +1225,32 @@
         "measured": 0
       },
       "apply_patch": {
-        "count": 676,
-        "sessions": 16,
-        "turns": 75,
+        "count": 712,
+        "sessions": 18,
+        "turns": 80,
         "failed": 0,
-        "measured": 676
+        "measured": 712
       },
       "web.search": {
-        "count": 232,
-        "sessions": 27,
-        "turns": 62,
+        "count": 239,
+        "sessions": 29,
+        "turns": 65,
         "failed": 0,
         "measured": 0
       },
       "codex_app": {
-        "count": 890,
-        "sessions": 12,
-        "turns": 20,
+        "count": 900,
+        "sessions": 13,
+        "turns": 22,
         "failed": 3,
-        "measured": 890
+        "measured": 900
       },
       "connectors": {
-        "count": 156,
-        "sessions": 14,
-        "turns": 21,
+        "count": 165,
+        "sessions": 16,
+        "turns": 25,
         "failed": 3,
-        "measured": 156
+        "measured": 165
       },
       "browse": {
         "count": 161,
@@ -1250,11 +1281,18 @@
         "measured": 0
       },
       "docs": {
-        "count": 37,
-        "sessions": 4,
-        "turns": 6,
-        "failed": 1,
-        "measured": 37
+        "count": 45,
+        "sessions": 5,
+        "turns": 7,
+        "failed": 3,
+        "measured": 45
+      },
+      "sleep": {
+        "count": 2,
+        "sessions": 2,
+        "turns": 2,
+        "failed": 0,
+        "measured": 0
       },
       "list_agents": {
         "count": 6,
@@ -1277,21 +1315,42 @@
         "failed": 0,
         "measured": 0
       },
-      "sleep": {
+      "read": {
+        "count": 101,
+        "sessions": 5,
+        "turns": 25,
+        "failed": 0,
+        "measured": 101
+      },
+      "write": {
+        "count": 17,
+        "sessions": 3,
+        "turns": 7,
+        "failed": 0,
+        "measured": 17
+      },
+      "edit": {
+        "count": 24,
+        "sessions": 5,
+        "turns": 15,
+        "failed": 0,
+        "measured": 24
+      },
+      "other": {
         "count": 1,
         "sessions": 1,
         "turns": 1,
         "failed": 0,
-        "measured": 0
+        "measured": 1
       }
     },
     "tokens": {
-      "input": 1177381834,
-      "cached": 1163226624,
+      "input": 1247336957,
+      "cached": 1231970944,
       "written": 0,
-      "output": 3498596,
-      "reasoning": 764717,
-      "requests": 9661,
+      "output": 3660400,
+      "reasoning": 801141,
+      "requests": 10420,
       "long": {
         "input": 0,
         "cached": 0,
@@ -1300,20 +1359,21 @@
       }
     },
     "changes": {
-      "add": 145,
-      "update": 977,
+      "add": 146,
+      "update": 1041,
       "delete": 30,
-      "insertions": 25119,
-      "removals": 10444,
+      "insertions": 25860,
+      "removals": 10737,
       "languages": {
-        "TypeScript": 512,
-        "Styles": 67,
-        "Other": 84,
-        "JavaScript": 379,
-        "Markdown": 37,
-        "Python": 23,
+        "TypeScript": 541,
+        "Styles": 72,
+        "Other": 85,
+        "JavaScript": 384,
+        "Markdown": 41,
+        "Python": 27,
         "Markup": 34,
-        "Data": 16
+        "Data": 18,
+        "Swift": 15
       }
     }
   },
@@ -2219,12 +2279,12 @@
     }
   },
   "saturday": {
-    "sessions": 40,
-    "turns": 230,
+    "sessions": 41,
+    "turns": 233,
     "agentTurns": 81,
-    "completed": 226,
+    "completed": 229,
     "interrupted": 4,
-    "durationMedian": 85692,
+    "durationMedian": 83097,
     "durationP90": 769372,
     "latencyMedian": 2328,
     "commands": {
@@ -3389,12 +3449,12 @@
       }
     },
     "tokens": {
-      "input": 821852334,
-      "cached": 811544832,
+      "input": 821858922,
+      "cached": 811548928,
       "written": 0,
-      "output": 2433781,
+      "output": 2433867,
       "reasoning": 502819,
-      "requests": 6737,
+      "requests": 6740,
       "long": {
         "input": 0,
         "cached": 0,
@@ -3421,77 +3481,77 @@
     }
   },
   "sunday": {
-    "sessions": 12,
-    "turns": 68,
-    "agentTurns": 17,
-    "completed": 67,
+    "sessions": 23,
+    "turns": 132,
+    "agentTurns": 18,
+    "completed": 129,
     "interrupted": 0,
-    "durationMedian": 114170,
-    "durationP90": 1220855,
-    "latencyMedian": 2054,
+    "durationMedian": 47011,
+    "durationP90": 437209,
+    "latencyMedian": 2088,
     "commands": {
       "kill": {
-        "count": 11,
-        "sessions": 3,
-        "turns": 8,
+        "count": 20,
+        "sessions": 6,
+        "turns": 13,
         "failed": 8,
-        "measured": 11
+        "measured": 16
       },
       "sleep": {
-        "count": 2,
-        "sessions": 2,
-        "turns": 2,
-        "failed": 1,
-        "measured": 2
+        "count": 60,
+        "sessions": 6,
+        "turns": 14,
+        "failed": 3,
+        "measured": 27
       },
       "npm": {
-        "count": 444,
-        "sessions": 6,
-        "turns": 31,
+        "count": 516,
+        "sessions": 11,
+        "turns": 41,
         "failed": 95,
-        "measured": 444
+        "measured": 458
       },
       "rg": {
-        "count": 345,
-        "sessions": 8,
-        "turns": 42,
-        "failed": 41,
-        "measured": 345
+        "count": 542,
+        "sessions": 18,
+        "turns": 77,
+        "failed": 43,
+        "measured": 459
       },
       "head": {
-        "count": 694,
-        "sessions": 10,
-        "turns": 47,
-        "failed": 42,
-        "measured": 694
+        "count": 1092,
+        "sessions": 20,
+        "turns": 81,
+        "failed": 51,
+        "measured": 1030
       },
       "cut": {
-        "count": 170,
-        "sessions": 7,
-        "turns": 13,
+        "count": 198,
+        "sessions": 13,
+        "turns": 24,
         "failed": 26,
-        "measured": 170
+        "measured": 188
       },
       "tail": {
-        "count": 425,
-        "sessions": 7,
-        "turns": 26,
-        "failed": 41,
-        "measured": 425
+        "count": 507,
+        "sessions": 15,
+        "turns": 42,
+        "failed": 44,
+        "measured": 492
       },
       "other": {
-        "count": 275,
-        "sessions": 5,
-        "turns": 17,
-        "failed": 57,
-        "measured": 275
+        "count": 643,
+        "sessions": 13,
+        "turns": 42,
+        "failed": 85,
+        "measured": 570
       },
       "git": {
-        "count": 350,
-        "sessions": 9,
-        "turns": 40,
-        "failed": 32,
-        "measured": 350
+        "count": 613,
+        "sessions": 19,
+        "turns": 63,
+        "failed": 35,
+        "measured": 540
       },
       "stat": {
         "count": 11,
@@ -3501,46 +3561,46 @@
         "measured": 11
       },
       "node": {
-        "count": 486,
-        "sessions": 8,
-        "turns": 34,
-        "failed": 48,
-        "measured": 486
+        "count": 579,
+        "sessions": 15,
+        "turns": 52,
+        "failed": 51,
+        "measured": 562
       },
       "xargs": {
-        "count": 5,
-        "sessions": 2,
-        "turns": 3,
+        "count": 7,
+        "sessions": 4,
+        "turns": 5,
         "failed": 0,
         "measured": 5
       },
       "ls": {
-        "count": 356,
-        "sessions": 10,
-        "turns": 36,
-        "failed": 45,
-        "measured": 356
+        "count": 505,
+        "sessions": 20,
+        "turns": 59,
+        "failed": 49,
+        "measured": 464
       },
       "cat": {
-        "count": 966,
-        "sessions": 10,
-        "turns": 47,
-        "failed": 49,
-        "measured": 966
+        "count": 1205,
+        "sessions": 15,
+        "turns": 57,
+        "failed": 55,
+        "measured": 1205
       },
       "sed": {
-        "count": 443,
-        "sessions": 8,
-        "turns": 44,
+        "count": 531,
+        "sessions": 12,
+        "turns": 52,
         "failed": 23,
-        "measured": 443
+        "measured": 531
       },
       "gh": {
-        "count": 22,
-        "sessions": 3,
-        "turns": 6,
-        "failed": 1,
-        "measured": 22
+        "count": 47,
+        "sessions": 12,
+        "turns": 17,
+        "failed": 5,
+        "measured": 40
       },
       "npx": {
         "count": 70,
@@ -3550,11 +3610,11 @@
         "measured": 70
       },
       "sort": {
-        "count": 16,
-        "sessions": 6,
-        "turns": 11,
+        "count": 17,
+        "sessions": 7,
+        "turns": 12,
         "failed": 1,
-        "measured": 16
+        "measured": 17
       },
       "uniq": {
         "count": 6,
@@ -3564,123 +3624,123 @@
         "measured": 6
       },
       "command": {
-        "count": 15,
-        "sessions": 4,
-        "turns": 9,
-        "failed": 0,
-        "measured": 15
-      },
-      "grep": {
-        "count": 222,
-        "sessions": 8,
-        "turns": 25,
-        "failed": 23,
-        "measured": 222
-      },
-      "cp": {
         "count": 19,
-        "sessions": 4,
-        "turns": 8,
+        "sessions": 5,
+        "turns": 10,
         "failed": 0,
         "measured": 19
       },
+      "grep": {
+        "count": 326,
+        "sessions": 16,
+        "turns": 50,
+        "failed": 23,
+        "measured": 269
+      },
+      "cp": {
+        "count": 35,
+        "sessions": 8,
+        "turns": 13,
+        "failed": 0,
+        "measured": 34
+      },
       "echo": {
-        "count": 74,
-        "sessions": 6,
-        "turns": 17,
+        "count": 87,
+        "sessions": 12,
+        "turns": 27,
         "failed": 7,
-        "measured": 74
+        "measured": 78
       },
       "test": {
-        "count": 38,
-        "sessions": 5,
-        "turns": 10,
+        "count": 41,
+        "sessions": 7,
+        "turns": 12,
         "failed": 2,
         "measured": 38
       },
       "wc": {
-        "count": 64,
-        "sessions": 7,
-        "turns": 18,
+        "count": 84,
+        "sessions": 14,
+        "turns": 27,
         "failed": 2,
-        "measured": 64
+        "measured": 78
       },
       "mv": {
-        "count": 14,
-        "sessions": 4,
-        "turns": 5,
+        "count": 15,
+        "sessions": 5,
+        "turns": 6,
         "failed": 0,
         "measured": 14
       },
       "awk": {
+        "count": 113,
+        "sessions": 6,
+        "turns": 11,
+        "failed": 7,
+        "measured": 113
+      },
+      "wait": {
+        "count": 26,
+        "sessions": 3,
+        "turns": 4,
+        "failed": 2,
+        "measured": 25
+      },
+      "diff": {
+        "count": 11,
+        "sessions": 2,
+        "turns": 4,
+        "failed": 1,
+        "measured": 11
+      },
+      "true": {
+        "count": 35,
+        "sessions": 8,
+        "turns": 17,
+        "failed": 0,
+        "measured": 32
+      },
+      "tar": {
+        "count": 6,
+        "sessions": 3,
+        "turns": 3,
+        "failed": 0,
+        "measured": 3
+      },
+      "curl": {
+        "count": 75,
+        "sessions": 9,
+        "turns": 18,
+        "failed": 3,
+        "measured": 37
+      },
+      "pwd": {
+        "count": 35,
+        "sessions": 13,
+        "turns": 31,
+        "failed": 6,
+        "measured": 28
+      },
+      "du": {
         "count": 28,
-        "sessions": 5,
-        "turns": 10,
+        "sessions": 10,
+        "turns": 15,
         "failed": 2,
         "measured": 28
       },
-      "wait": {
-        "count": 24,
-        "sessions": 1,
-        "turns": 2,
-        "failed": 2,
-        "measured": 24
-      },
-      "diff": {
-        "count": 7,
-        "sessions": 1,
-        "turns": 3,
-        "failed": 0,
-        "measured": 7
-      },
-      "true": {
-        "count": 30,
-        "sessions": 4,
-        "turns": 12,
-        "failed": 0,
-        "measured": 30
-      },
-      "tar": {
-        "count": 1,
-        "sessions": 1,
-        "turns": 1,
-        "failed": 0,
-        "measured": 1
-      },
-      "curl": {
-        "count": 18,
-        "sessions": 4,
-        "turns": 8,
-        "failed": 2,
-        "measured": 18
-      },
-      "pwd": {
-        "count": 25,
-        "sessions": 6,
-        "turns": 21,
-        "failed": 6,
-        "measured": 25
-      },
-      "du": {
-        "count": 24,
-        "sessions": 7,
-        "turns": 12,
-        "failed": 2,
-        "measured": 24
-      },
       "lsof": {
-        "count": 51,
-        "sessions": 4,
-        "turns": 16,
+        "count": 70,
+        "sessions": 5,
+        "turns": 19,
         "failed": 3,
-        "measured": 51
+        "measured": 70
       },
       "cd": {
-        "count": 234,
-        "sessions": 5,
-        "turns": 15,
-        "failed": 28,
-        "measured": 234
+        "count": 328,
+        "sessions": 13,
+        "turns": 39,
+        "failed": 29,
+        "measured": 255
       },
       "type": {
         "count": 1,
@@ -3690,11 +3750,11 @@
         "measured": 1
       },
       "printf": {
-        "count": 12,
-        "sessions": 4,
-        "turns": 6,
+        "count": 18,
+        "sessions": 7,
+        "turns": 11,
         "failed": 3,
-        "measured": 12
+        "measured": 14
       },
       "wrangler": {
         "count": 3,
@@ -3704,18 +3764,18 @@
         "measured": 3
       },
       "nl": {
-        "count": 125,
-        "sessions": 5,
-        "turns": 12,
+        "count": 127,
+        "sessions": 7,
+        "turns": 14,
         "failed": 1,
-        "measured": 125
+        "measured": 127
       },
       "prettier": {
-        "count": 40,
+        "count": 41,
         "sessions": 4,
-        "turns": 16,
+        "turns": 17,
         "failed": 6,
-        "measured": 40
+        "measured": 41
       },
       "eslint": {
         "count": 12,
@@ -3725,25 +3785,25 @@
         "measured": 12
       },
       "vitest": {
-        "count": 9,
-        "sessions": 2,
-        "turns": 3,
-        "failed": 3,
-        "measured": 9
-      },
-      "tsc": {
-        "count": 10,
-        "sessions": 2,
+        "count": 11,
+        "sessions": 3,
         "turns": 4,
         "failed": 4,
-        "measured": 10
+        "measured": 11
+      },
+      "tsc": {
+        "count": 14,
+        "sessions": 4,
+        "turns": 6,
+        "failed": 4,
+        "measured": 14
       },
       "python3": {
-        "count": 134,
-        "sessions": 6,
-        "turns": 21,
+        "count": 173,
+        "sessions": 12,
+        "turns": 30,
         "failed": 7,
-        "measured": 134
+        "measured": 151
       },
       "sqlite3": {
         "count": 4,
@@ -3753,18 +3813,18 @@
         "measured": 4
       },
       "which": {
-        "count": 29,
-        "sessions": 5,
-        "turns": 9,
-        "failed": 10,
-        "measured": 29
+        "count": 57,
+        "sessions": 13,
+        "turns": 18,
+        "failed": 11,
+        "measured": 49
       },
       "find": {
-        "count": 39,
-        "sessions": 7,
-        "turns": 14,
+        "count": 50,
+        "sessions": 13,
+        "turns": 20,
         "failed": 1,
-        "measured": 39
+        "measured": 46
       },
       "base64": {
         "count": 4,
@@ -3774,44 +3834,44 @@
         "measured": 4
       },
       "sips": {
-        "count": 26,
-        "sessions": 3,
-        "turns": 4,
-        "failed": 1,
-        "measured": 26
+        "count": 52,
+        "sessions": 5,
+        "turns": 6,
+        "failed": 2,
+        "measured": 52
       },
       "shasum": {
-        "count": 5,
-        "sessions": 2,
-        "turns": 4,
+        "count": 13,
+        "sessions": 6,
+        "turns": 9,
         "failed": 0,
-        "measured": 5
+        "measured": 8
       },
       "ps": {
-        "count": 5,
-        "sessions": 1,
-        "turns": 2,
+        "count": 17,
+        "sessions": 4,
+        "turns": 6,
         "failed": 1,
-        "measured": 5
+        "measured": 8
       },
       "docker": {
-        "count": 3,
-        "sessions": 1,
-        "turns": 1,
-        "failed": 0,
-        "measured": 3
+        "count": 23,
+        "sessions": 2,
+        "turns": 2,
+        "failed": 3,
+        "measured": 23
       },
       "file": {
-        "count": 6,
-        "sessions": 3,
-        "turns": 4,
+        "count": 8,
+        "sessions": 5,
+        "turns": 6,
         "failed": 0,
-        "measured": 6
+        "measured": 7
       },
       "mkdir": {
-        "count": 13,
-        "sessions": 3,
-        "turns": 9,
+        "count": 14,
+        "sessions": 4,
+        "turns": 10,
         "failed": 2,
         "measured": 13
       },
@@ -3858,11 +3918,11 @@
         "measured": 4
       },
       "bash": {
-        "count": 15,
-        "sessions": 1,
-        "turns": 1,
-        "failed": 0,
-        "measured": 15
+        "count": 17,
+        "sessions": 2,
+        "turns": 2,
+        "failed": 1,
+        "measured": 17
       },
       "zsh": {
         "count": 2,
@@ -3872,9 +3932,9 @@
         "measured": 2
       },
       "rm": {
-        "count": 3,
-        "sessions": 2,
-        "turns": 2,
+        "count": 8,
+        "sessions": 4,
+        "turns": 6,
         "failed": 3,
         "measured": 3
       },
@@ -3893,32 +3953,32 @@
         "measured": 1
       },
       "cmp": {
-        "count": 2,
-        "sessions": 1,
-        "turns": 1,
-        "failed": 0,
-        "measured": 2
-      },
-      "strings": {
-        "count": 2,
+        "count": 3,
         "sessions": 2,
         "turns": 2,
         "failed": 0,
-        "measured": 2
+        "measured": 3
+      },
+      "strings": {
+        "count": 3,
+        "sessions": 3,
+        "turns": 3,
+        "failed": 0,
+        "measured": 3
       },
       "xcrun": {
-        "count": 4,
-        "sessions": 1,
-        "turns": 1,
-        "failed": 0,
-        "measured": 4
+        "count": 42,
+        "sessions": 2,
+        "turns": 2,
+        "failed": 1,
+        "measured": 42
       },
       "cf": {
-        "count": 47,
+        "count": 58,
         "sessions": 2,
-        "turns": 3,
+        "turns": 4,
         "failed": 4,
-        "measured": 47
+        "measured": 58
       },
       "dig": {
         "count": 2,
@@ -3926,13 +3986,6 @@
         "turns": 1,
         "failed": 1,
         "measured": 2
-      },
-      "date": {
-        "count": 1,
-        "sessions": 1,
-        "turns": 1,
-        "failed": 0,
-        "measured": 1
       },
       "tsx": {
         "count": 2,
@@ -3942,80 +3995,187 @@
         "measured": 2
       },
       "playwright": {
+        "count": 3,
+        "sessions": 1,
+        "turns": 2,
+        "failed": 0,
+        "measured": 3
+      },
+      "ffprobe": {
+        "count": 12,
+        "sessions": 2,
+        "turns": 2,
+        "failed": 0,
+        "measured": 12
+      },
+      "pnpm": {
+        "count": 76,
+        "sessions": 8,
+        "turns": 15,
+        "failed": 8,
+        "measured": 43
+      },
+      "ffmpeg": {
+        "count": 22,
+        "sessions": 2,
+        "turns": 2,
+        "failed": 0,
+        "measured": 22
+      },
+      "vite": {
+        "count": 1,
+        "sessions": 1,
+        "turns": 1,
+        "failed": 1,
+        "measured": 1
+      },
+      "ln": {
+        "count": 2,
+        "sessions": 2,
+        "turns": 2,
+        "failed": 0,
+        "measured": 1
+      },
+      "xcodebuild": {
+        "count": 16,
+        "sessions": 1,
+        "turns": 1,
+        "failed": 0,
+        "measured": 16
+      },
+      "make": {
         "count": 1,
         "sessions": 1,
         "turns": 1,
         "failed": 0,
         "measured": 1
+      },
+      "jq": {
+        "count": 152,
+        "sessions": 1,
+        "turns": 1,
+        "failed": 8,
+        "measured": 152
+      },
+      "date": {
+        "count": 5,
+        "sessions": 5,
+        "turns": 5,
+        "failed": 0,
+        "measured": 2
+      },
+      "realpath": {
+        "count": 1,
+        "sessions": 1,
+        "turns": 1,
+        "failed": 0,
+        "measured": 0
+      },
+      "perl": {
+        "count": 2,
+        "sessions": 1,
+        "turns": 1,
+        "failed": 0,
+        "measured": 0
+      },
+      "pgrep": {
+        "count": 1,
+        "sessions": 1,
+        "turns": 1,
+        "failed": 0,
+        "measured": 0
+      },
+      "readlink": {
+        "count": 2,
+        "sessions": 1,
+        "turns": 2,
+        "failed": 0,
+        "measured": 0
       }
     },
     "actions": {
-      "npm run": 286,
-      "npm test": 108,
-      "git diff": 102,
-      "git status": 100,
-      "git log": 24,
-      "gh pr": 1,
+      "npm run": 298,
+      "npm test": 113,
+      "git diff": 184,
+      "git status": 178,
+      "git log": 40,
+      "gh pr": 11,
       "npx prettier": 18,
       "npm ci": 4,
       "npx wrangler": 11,
-      "git remote": 27,
-      "gh repo": 3,
-      "git fetch": 2,
-      "git add": 3,
-      "git commit": 3,
-      "git rev-parse": 17,
-      "git push": 4,
-      "gh api": 17,
+      "git remote": 38,
+      "gh repo": 7,
+      "git fetch": 5,
+      "git add": 12,
+      "git commit": 12,
+      "git rev-parse": 26,
+      "git push": 15,
+      "gh api": 28,
       "npx eslint": 11,
       "npx tsc": 9,
       "git grep": 4,
-      "git show": 6,
+      "git show": 13,
       "npm start": 1,
       "npx shadcn": 16,
-      "npm install": 6,
+      "npm install": 7,
       "npm uninstall": 4,
-      "git branch": 5,
+      "git branch": 7,
       "gh auth": 1,
-      "git config": 3,
-      "cf deploy": 11,
-      "npm view": 7
+      "git config": 11,
+      "cf deploy": 14,
+      "npm view": 33,
+      "pnpm run": 26,
+      "pnpm exec": 23,
+      "pnpm lint": 2,
+      "pnpm format": 1,
+      "pnpm test": 4,
+      "docker ps": 3,
+      "docker compose": 4,
+      "docker exec": 9,
+      "npm publish": 3,
+      "pnpm install": 2,
+      "git tag": 1
     },
     "pairs": {
       "kill": {
         "node": 5,
-        "npm": 4,
+        "npm": 5,
         "cd": 3
       },
+      "sleep": {
+        "jq": 18,
+        "head": 17,
+        "awk": 11
+      },
       "npm": {
-        "cd": 93,
-        "tail": 91,
-        "head": 68
+        "cd": 111,
+        "tail": 95,
+        "head": 76
       },
       "rg": {
-        "head": 155,
-        "cat": 114,
-        "tail": 103
+        "head": 250,
+        "cat": 173,
+        "tail": 123
       },
       "head": {
-        "cat": 228,
-        "rg": 155,
-        "ls": 148
+        "cat": 302,
+        "rg": 250,
+        "ls": 206
       },
       "cut": {
-        "head": 84,
-        "rg": 68,
-        "tail": 60
+        "head": 98,
+        "rg": 79,
+        "tail": 70
       },
       "tail": {
-        "head": 124,
-        "cat": 121,
-        "rg": 103
+        "head": 146,
+        "cat": 141,
+        "rg": 123
       },
       "git": {
-        "head": 109,
-        "cat": 95,
-        "ls": 75
+        "head": 162,
+        "cat": 133,
+        "ls": 119
       },
       "stat": {
         "ls": 6,
@@ -4023,38 +4183,39 @@
         "git": 4
       },
       "node": {
-        "cat": 120,
-        "tail": 77,
-        "ls": 65
+        "cat": 131,
+        "tail": 81,
+        "ls": 79
       },
       "xargs": {
         "git": 3,
+        "head": 3,
         "ls": 3
       },
       "ls": {
-        "head": 148,
-        "cat": 133,
-        "tail": 85
+        "head": 206,
+        "cat": 181,
+        "git": 119
       },
       "cat": {
-        "head": 228,
-        "sed": 156,
-        "ls": 133
+        "head": 302,
+        "sed": 205,
+        "ls": 181
       },
       "sed": {
-        "cat": 156,
-        "head": 139,
-        "rg": 86
+        "cat": 205,
+        "head": 184,
+        "rg": 121
       },
       "gh": {
-        "git": 8,
-        "head": 8,
-        "cd": 6
+        "git": 17,
+        "cd": 10,
+        "head": 9
       },
       "sort": {
+        "git": 12,
         "head": 12,
-        "git": 11,
-        "grep": 9
+        "cat": 9
       },
       "uniq": {
         "sort": 6,
@@ -4062,24 +4223,24 @@
         "git": 4
       },
       "command": {
-        "cat": 9,
-        "ls": 8,
-        "grep": 7
+        "cat": 11,
+        "ls": 10,
+        "grep": 9
       },
       "grep": {
-        "head": 130,
-        "cat": 90,
-        "ls": 73
+        "head": 165,
+        "cat": 110,
+        "ls": 94
       },
       "echo": {
-        "head": 25,
-        "rg": 21,
-        "tail": 20
+        "head": 26,
+        "tail": 24,
+        "rg": 22
       },
       "test": {
-        "echo": 12,
+        "echo": 13,
         "head": 12,
-        "ls": 9
+        "ls": 10
       },
       "npx": {
         "head": 10,
@@ -4087,61 +4248,62 @@
         "git": 9
       },
       "wc": {
-        "git": 36,
-        "ls": 25,
-        "cat": 24
+        "git": 44,
+        "ls": 35,
+        "head": 30
       },
       "mv": {
         "cat": 3,
-        "git": 3,
-        "npm": 3
+        "cd": 3,
+        "git": 3
       },
       "awk": {
-        "git": 12,
-        "lsof": 11,
-        "head": 7
+        "head": 73,
+        "jq": 65,
+        "sips": 18
       },
       "wait": {
-        "cut": 5,
-        "echo": 5,
-        "node": 5
+        "echo": 6,
+        "tail": 6,
+        "cut": 5
       },
       "diff": {
-        "wc": 4,
-        "node": 3
+        "cd": 4,
+        "head": 4,
+        "ls": 4
       },
       "true": {
-        "ls": 15,
-        "git": 13,
-        "grep": 10
+        "ls": 16,
+        "git": 15,
+        "grep": 13
       },
       "pwd": {
-        "ls": 22,
-        "git": 17,
-        "cat": 13
-      },
-      "du": {
-        "ls": 19,
-        "head": 15,
-        "tail": 10
-      },
-      "lsof": {
-        "node": 18,
-        "ls": 16,
+        "ls": 29,
+        "git": 24,
         "cat": 14
       },
+      "du": {
+        "ls": 21,
+        "head": 16,
+        "tail": 12
+      },
+      "lsof": {
+        "cat": 21,
+        "ls": 21,
+        "git": 19
+      },
       "cd": {
-        "head": 112,
-        "npm": 93,
-        "tail": 80
+        "head": 140,
+        "npm": 111,
+        "tail": 93
       },
       "printf": {
-        "cat": 5,
-        "git": 5,
-        "grep": 5
+        "git": 7,
+        "cat": 6,
+        "ls": 6
       },
       "nl": {
-        "sed": 29,
+        "sed": 31,
         "rg": 9,
         "cat": 8
       },
@@ -4158,14 +4320,14 @@
       "tsc": {
         "eslint": 7,
         "prettier": 7,
-        "head": 4
+        "node": 5
       },
       "vitest": {
         "tsc": 4
       },
       "python3": {
-        "cat": 44,
-        "node": 37,
+        "cat": 52,
+        "node": 38,
         "npm": 37
       },
       "sqlite3": {
@@ -4173,45 +4335,57 @@
         "ls": 3
       },
       "which": {
-        "ls": 17,
-        "head": 15,
-        "cat": 14
+        "ls": 34,
+        "cat": 27,
+        "head": 26
       },
       "find": {
-        "head": 31,
-        "cat": 21,
-        "ls": 16
+        "head": 36,
+        "cat": 26,
+        "ls": 23
       },
       "base64": {
         "gh": 3,
         "head": 3
       },
       "sips": {
-        "cd": 7,
-        "ls": 4
+        "head": 25,
+        "jq": 25,
+        "awk": 18
       },
       "curl": {
-        "node": 4,
-        "head": 3,
-        "ls": 3
+        "grep": 25,
+        "head": 24,
+        "npm": 13
       },
       "shasum": {
-        "ls": 3
+        "curl": 6,
+        "ls": 3,
+        "npm": 3
       },
       "cp": {
+        "ls": 7,
+        "git": 6,
+        "cat": 5
+      },
+      "ps": {
+        "grep": 8,
+        "python3": 5,
+        "kill": 3
+      },
+      "docker": {
         "ls": 4,
-        "cat": 3,
-        "git": 3
+        "cat": 3
       },
       "file": {
-        "git": 4,
-        "head": 4,
-        "ls": 4
+        "ls": 6,
+        "git": 5,
+        "head": 5
       },
       "mkdir": {
         "cat": 7,
-        "ls": 5,
-        "node": 5
+        "cd": 5,
+        "ls": 5
       },
       "tee": {
         "cat": 8,
@@ -4236,34 +4410,65 @@
       "cwebp": {
         "ls": 3
       },
-      "xcrun": {
+      "cmp": {
+        "git": 3
+      },
+      "strings": {
         "head": 3
       },
+      "xcrun": {
+        "xcodebuild": 14,
+        "head": 6,
+        "grep": 5
+      },
       "cf": {
-        "head": 20,
+        "head": 22,
         "cat": 10,
         "rg": 9
+      },
+      "ffprobe": {
+        "ls": 9,
+        "head": 6,
+        "cd": 5
+      },
+      "pnpm": {
+        "git": 16,
+        "tail": 14,
+        "cd": 12
+      },
+      "ffmpeg": {
+        "cd": 8,
+        "ls": 7,
+        "ffprobe": 5
+      },
+      "xcodebuild": {
+        "xcrun": 14
+      },
+      "jq": {
+        "head": 110,
+        "awk": 65,
+        "sips": 25
       }
     },
     "tools": {
       "exec_command": {
-        "count": 1496,
-        "sessions": 11,
-        "turns": 60,
-        "failed": 160,
-        "measured": 1496
+        "count": 2201,
+        "sessions": 22,
+        "turns": 112,
+        "failed": 191,
+        "measured": 2026
       },
       "apply_patch": {
-        "count": 193,
-        "sessions": 4,
-        "turns": 20,
+        "count": 229,
+        "sessions": 6,
+        "turns": 25,
         "failed": 0,
-        "measured": 193
+        "measured": 229
       },
       "view_image": {
-        "count": 116,
-        "sessions": 6,
-        "turns": 13,
+        "count": 216,
+        "sessions": 9,
+        "turns": 19,
         "failed": 0,
         "measured": 0
       },
@@ -4289,9 +4494,9 @@
         "measured": 0
       },
       "web.search": {
-        "count": 31,
-        "sessions": 6,
-        "turns": 11,
+        "count": 38,
+        "sessions": 8,
+        "turns": 14,
         "failed": 0,
         "measured": 0
       },
@@ -4310,11 +4515,11 @@
         "measured": 0
       },
       "docs": {
-        "count": 12,
-        "sessions": 3,
-        "turns": 5,
-        "failed": 0,
-        "measured": 12
+        "count": 20,
+        "sessions": 4,
+        "turns": 6,
+        "failed": 2,
+        "measured": 20
       },
       "browse": {
         "count": 57,
@@ -4324,18 +4529,18 @@
         "measured": 57
       },
       "connectors": {
-        "count": 10,
-        "sessions": 3,
-        "turns": 3,
+        "count": 19,
+        "sessions": 5,
+        "turns": 7,
         "failed": 0,
-        "measured": 10
+        "measured": 19
       },
       "codex_app": {
-        "count": 23,
-        "sessions": 2,
-        "turns": 3,
+        "count": 33,
+        "sessions": 3,
+        "turns": 5,
         "failed": 1,
-        "measured": 23
+        "measured": 33
       },
       "send_message_to_user_async": {
         "count": 4,
@@ -4350,15 +4555,50 @@
         "turns": 2,
         "failed": 0,
         "measured": 6
+      },
+      "sleep": {
+        "count": 1,
+        "sessions": 1,
+        "turns": 1,
+        "failed": 0,
+        "measured": 0
+      },
+      "read": {
+        "count": 101,
+        "sessions": 5,
+        "turns": 25,
+        "failed": 0,
+        "measured": 101
+      },
+      "write": {
+        "count": 17,
+        "sessions": 3,
+        "turns": 7,
+        "failed": 0,
+        "measured": 17
+      },
+      "edit": {
+        "count": 24,
+        "sessions": 5,
+        "turns": 15,
+        "failed": 0,
+        "measured": 24
+      },
+      "other": {
+        "count": 1,
+        "sessions": 1,
+        "turns": 1,
+        "failed": 0,
+        "measured": 1
       }
     },
     "tokens": {
-      "input": 278407626,
-      "cached": 275572224,
+      "input": 348356161,
+      "cached": 344312448,
       "written": 0,
-      "output": 805480,
-      "reasoning": 219260,
-      "requests": 2124,
+      "output": 967198,
+      "reasoning": 255684,
+      "requests": 2880,
       "long": {
         "input": 0,
         "cached": 0,
@@ -4367,20 +4607,21 @@
       }
     },
     "changes": {
-      "add": 5,
-      "update": 292,
+      "add": 6,
+      "update": 356,
       "delete": 10,
-      "insertions": 3963,
-      "removals": 2686,
+      "insertions": 4704,
+      "removals": 2979,
       "languages": {
-        "Styles": 18,
-        "TypeScript": 193,
-        "JavaScript": 48,
-        "Markdown": 16,
-        "Other": 3,
-        "Python": 9,
+        "Styles": 23,
+        "TypeScript": 222,
+        "JavaScript": 53,
+        "Markdown": 20,
+        "Other": 4,
+        "Python": 13,
         "Markup": 14,
-        "Data": 6
+        "Data": 8,
+        "Swift": 15
       }
     }
   },
@@ -4640,9 +4881,9 @@
     {
       "commands": 823,
       "tools": 459,
-      "turns": 17,
-      "tokens": 43246954,
-      "costNanoUsd": 29051369600
+      "turns": 20,
+      "tokens": 43253628,
+      "costNanoUsd": 29076384000
     },
     {
       "commands": 1882,
@@ -4855,32 +5096,32 @@
       "costNanoUsd": 20316179200
     },
     {
-      "commands": 781,
-      "tools": 200,
+      "commands": 802,
+      "tools": 204,
+      "turns": 13,
+      "tokens": 26992108,
+      "costNanoUsd": 15131340800
+    },
+    {
+      "commands": 1235,
+      "tools": 465,
+      "turns": 26,
+      "tokens": 34530695,
+      "costNanoUsd": 22444990400
+    },
+    {
+      "commands": 1324,
+      "tools": 469,
+      "turns": 29,
+      "tokens": 32813362,
+      "costNanoUsd": 20250409600
+    },
+    {
+      "commands": 634,
+      "tools": 142,
       "turns": 11,
-      "tokens": 26973537,
-      "costNanoUsd": 15072699200
-    },
-    {
-      "commands": 182,
-      "tools": 61,
-      "turns": 4,
-      "tokens": 6970735,
-      "costNanoUsd": 5187812800
-    },
-    {
-      "commands": 0,
-      "tools": 0,
-      "turns": 0,
-      "tokens": 0,
-      "costNanoUsd": 0
-    },
-    {
-      "commands": 0,
-      "tools": 0,
-      "turns": 0,
-      "tokens": 0,
-      "costNanoUsd": 0
+      "tokens": 9718360,
+      "costNanoUsd": 6065068800
     },
     {
       "commands": 0,

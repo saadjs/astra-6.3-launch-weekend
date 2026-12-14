@@ -5,8 +5,9 @@ import { collect } from "./read"
 import { serializeSnapshot } from "./schema"
 
 const source = process.env.CODEX_HOME ?? join(homedir(), ".codex")
+const pi = process.env.PI_CODING_AGENT_DIR ?? join(homedir(), ".pi", "agent")
 const output = new URL("../src/data/weekend.json", import.meta.url)
-const { report, incomplete } = await collect(source)
+const { report, incomplete } = await collect(source, Date.now(), pi)
 const temp = new URL("weekend.json.local", output)
 await writeFile(temp, serializeSnapshot(report))
 await rename(temp, output)

@@ -42,6 +42,9 @@ export const toolCatalog = {
     "Shell",
     "Runs a shell command. A single run can include several programs, pipes or chained steps.",
   ],
+  read: ["Files", "Reads a file in Pi CLI."],
+  edit: ["File edits", "Replaces text in a file in Pi CLI."],
+  write: ["File edits", "Creates or overwrites a file in Pi CLI."],
   apply_patch: [
     "File edits",
     "Applies one patch, which may add, change or remove several files.",
