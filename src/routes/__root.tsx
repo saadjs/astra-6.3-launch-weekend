@@ -7,6 +7,10 @@ const description =
   "Explore a weekend of Astra 6.3 activity, including commands, tools, edits, token usage and estimated API cost."
 
 export const Route = createRootRoute({
+  headers: () => ({
+    // Revalidate each snapshot and prevent automatic analytics injection into the HTML.
+    "Cache-Control": "public, no-cache, no-transform",
+  }),
   head: () => ({
     meta: [
       { charSet: "utf-8" },

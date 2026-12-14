@@ -36,6 +36,8 @@ test("renders aggregate totals without hydration errors, external requests or do
   })
   const response = await page.goto("/", { waitUntil: "networkidle" })
   expect(response?.status()).toBe(200)
+  expect(response?.headers()["cache-control"]).toContain("no-transform")
+  expect(response?.headers()["cache-control"]).toContain("no-cache")
   expect(await response?.text()).toContain("Astra")
   await expect(
     page.getByRole("heading", { name: "Astra 6.3", level: 1 })
