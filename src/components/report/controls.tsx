@@ -238,7 +238,7 @@ function About({ footer = false }: { footer?: boolean }) {
         <DialogHeader>
           <DialogTitle>About this report</DialogTitle>
           <DialogDescription>
-            Dec 11–13, 2026 · Astra 6.3 · Weekend snapshot
+            Dec 11–14, 2026 · Astra 6.3 · Weekend snapshot
           </DialogDescription>
         </DialogHeader>
         <section className="prose" aria-label="Methodology" tabIndex={0}>
@@ -271,8 +271,8 @@ function About({ footer = false }: { footer?: boolean }) {
           </p>
           <p>
             Charts use hourly buckets in New York time. Turns are counted when
-            they start and tool results when recorded. The report ends at
-            collection time or the end of Sunday, whichever comes first.
+            they start and tool results when recorded. The report excludes
+            events at or after 7:45 AM EST on Monday, December 14.
           </p>
           <h3>How cost is estimated</h3>
           <p>
@@ -414,7 +414,7 @@ export function Footer() {
       <div>
         <Clock />
         <span>
-          Generated{" "}
+          Data before{" "}
           <time dateTime={generatedAt.toISOString()}>{generatedLabel}</time>
         </span>
       </div>

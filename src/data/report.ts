@@ -136,6 +136,6 @@ export const formatMetric = (metric: Metric, value: number, short = false) =>
 export const clockLabel = (hour: number) =>
   (hour % 12 || 12) + (hour % 24 < 12 ? " AM" : " PM")
 export const dayLabel = (hour: number) =>
-  ["Fri", "Sat", "Sun"][Math.floor(hour / 24)]
+  ["Fri", "Sat", "Sun", "Mon"][Math.floor(hour / 24)]
 export const fullTime = (hour: number) =>
   dayLabel(hour) + " · " + clockLabel(hour)

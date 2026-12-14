@@ -1,4 +1,5 @@
 import { isDeepStrictEqual } from "node:util"
+import { hourCount } from "./window"
 import { z } from "zod"
 import {
   commandGroups,
@@ -70,7 +71,8 @@ const shape = z.strictObject({
   friday: breakdown,
   saturday: breakdown,
   sunday: breakdown,
-  hours: z.array(hour).length(72),
+  monday: breakdown,
+  hours: z.array(hour).length(hourCount),
 })
 
 export type Summary = z.infer<typeof breakdown>

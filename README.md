@@ -1,6 +1,6 @@
 # [Flightlog](https://astra.saad.sh)
 
-An hourly report on GPT-6.3 Astra in Codex and Pi CLI for December 11–13, 2026 (New York time). Explore commands, tool calls, token usage, and [estimated API costs](src/data/pricing.ts).
+An hourly report on GPT-6.3 Astra in Codex and Pi CLI for December 11–14, 2026, ending just before 7:45 AM Monday (New York time). Explore commands, tool calls, token usage, and [estimated API costs](src/data/pricing.ts).
 
 ## Run locally
 

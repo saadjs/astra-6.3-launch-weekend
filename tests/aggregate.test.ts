@@ -70,7 +70,7 @@ function report(...input: RecordLine[]) {
 }
 
 describe("Astra scope", () => {
-  test("joins late completions, ignores neighboring models and stops at the weekend boundary", () => {
+  test("joins late completions, ignores neighboring models and stops at the Monday cutoff", () => {
     const r = report(
       context("early", model, "2026-12-11T04:59:59Z"),
       command("node", "first", "early"),
@@ -79,13 +79,18 @@ describe("Astra scope", () => {
       token(500),
       command("git status", "n", "b"),
       command("cat ./hidden", "x", "a"),
-      context("monday", model, "2026-12-14T05:00:00Z"),
+      context("monday", model, "2026-12-14T12:45:00Z"),
       command("ls", "m", "monday")
     )
     expect(r.weekend.turns).toEqual(1)
     expect(r.friday.turns).toEqual(1)
     expect(Object.keys(r.saturday.commands)).toEqual(["cat"])
     expect(r.weekend.tokens.requests).toEqual(0)
+  })
+  test("includes the last millisecond before the Monday cutoff", () => {
+    const r = report(context("last", model, "2026-12-14T12:44:59.999Z"))
+    expect(r.monday.turns).toBe(1)
+    expect(r.hours[79]?.turns).toBe(1)
   })
   test("excludes conflicting model labels even for previously seen turns", () => {
     const r = report(

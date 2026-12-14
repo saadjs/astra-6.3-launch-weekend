@@ -1,6 +1,7 @@
 import { existsSync, createReadStream } from "node:fs"
 import { readdir, stat } from "node:fs/promises"
 import { join } from "node:path"
+import { cutoff } from "./window"
 import { PiHistory, PiSession, type PiEntry } from "./pi"
 import { Aggregator, type RecordLine } from "./aggregate"
 
@@ -52,6 +53,7 @@ export async function collect(
   generatedAt = Date.now(),
   piHome?: string
 ) {
+  generatedAt = Math.min(generatedAt, cutoff)
   const aggregator = new Aggregator()
   const history = new PiHistory()
   const files: { file: string; size: number; active: boolean; pi: boolean }[] =

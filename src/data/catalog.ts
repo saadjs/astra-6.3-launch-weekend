@@ -1,12 +1,13 @@
 export const dates = {
-  weekend: "Dec 11 – 13, 2026",
+  weekend: "Dec 11 – 14, 2026",
   friday: "Fri, Dec 11",
   saturday: "Sat, Dec 12",
   sunday: "Sun, Dec 13",
+  monday: "Mon, Dec 14",
 } as const
 
 export type Period = keyof typeof dates
-export const days = ["friday", "saturday", "sunday"] as const
+export const days = ["friday", "saturday", "sunday", "monday"] as const
 export const sections = {
   overview: "Overview",
   commands: "Commands",

@@ -19,9 +19,9 @@ import {
   type Summary,
 } from "./schema"
 
+import { start, cutoff, hourMs, hourCount } from "./window"
+
 export const model = "gpt-6.3-astra"
-const start = Date.parse("2026-12-11T00:00:00-05:00")
-const hourMs = 3600000
 
 interface Turn {
   session: string
@@ -237,7 +237,8 @@ function tallyChanges(bucket: Bucket, item: Item) {
 }
 
 function hourOf(timestamp: string) {
-  return Math.floor((Date.parse(timestamp) - start) / hourMs)
+  const time = Date.parse(timestamp)
+  return time >= cutoff ? -1 : Math.floor((time - start) / hourMs)
 }
 
 export class Aggregator {
@@ -246,8 +247,9 @@ export class Aggregator {
     friday: new Bucket(),
     saturday: new Bucket(),
     sunday: new Bucket(),
+    monday: new Bucket(),
   }
-  private hours: Hour[] = Array.from({ length: 72 }, () => ({
+  private hours: Hour[] = Array.from({ length: hourCount }, () => ({
     commands: 0,
     tools: 0,
     turns: 0,
@@ -551,6 +553,7 @@ export class Aggregator {
       friday: this.buckets.friday.finish(),
       saturday: this.buckets.saturday.finish(),
       sunday: this.buckets.sunday.finish(),
+      monday: this.buckets.monday.finish(),
       hours: this.hours,
     }
     assertPublic(report)
