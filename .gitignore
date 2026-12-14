@@ -14,3 +14,16 @@ todos.json
 
 # typescript
 *.tsbuildinfo
+
+# Local tools and test outputs
+.agents/
+.dev.vars*
+playwright-report/
+test-results/
+coverage/
+*.jsonl
+*.sqlite*
+*.log
+*.pem
+*.key
+.cloudflare/

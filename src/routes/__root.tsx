@@ -1,34 +1,40 @@
 import { HeadContent, Scripts, createRootRoute } from "@tanstack/react-router"
-import { TanStackRouterDevtoolsPanel } from "@tanstack/react-router-devtools"
-import { TanStackDevtools } from "@tanstack/react-devtools"
-
 import appCss from "../styles.css?url"
+
+const siteUrl = import.meta.env.VITE_SITE_URL
+const title = "Astra 6.3 · Weekend report"
+const description =
+  "Explore a weekend of Astra 6.3 activity, including commands, tools, edits, token usage and estimated API cost."
 
 export const Route = createRootRoute({
   head: () => ({
     meta: [
-      {
-        charSet: "utf-8",
-      },
-      {
-        name: "viewport",
-        content: "width=device-width, initial-scale=1",
-      },
-      {
-        title: "TanStack Start Starter",
-      },
+      { charSet: "utf-8" },
+      { name: "viewport", content: "width=device-width, initial-scale=1" },
+      { title },
+      { name: "description", content: description },
+      { name: "theme-color", content: "#0a0a0c" },
+      { property: "og:type", content: "website" },
+      { property: "og:title", content: title },
+      { property: "og:description", content: description },
+      { property: "og:url", content: siteUrl },
+      { property: "og:image", content: siteUrl + "dawn.webp" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "referrer", content: "no-referrer" },
     ],
     links: [
-      {
-        rel: "stylesheet",
-        href: appCss,
-      },
+      { rel: "canonical", href: siteUrl },
+      { rel: "icon", type: "image/svg+xml", href: "/flightlog.svg" },
+      { rel: "manifest", href: "/manifest.json" },
+      { rel: "stylesheet", href: appCss },
     ],
   }),
   notFoundComponent: () => (
-    <main className="container mx-auto p-4 pt-16">
-      <h1>404</h1>
-      <p>The requested page could not be found.</p>
+    <main className="mx-auto flex min-h-svh max-w-lg flex-col justify-center gap-4 px-6">
+      <h1 className="text-3xl font-semibold">Page not found</h1>
+      <a className="underline" href="/">
+        Back to the weekend report
+      </a>
     </main>
   ),
   shellComponent: RootDocument,
@@ -42,17 +48,6 @@ function RootDocument({ children }: { children: React.ReactNode }) {
       </head>
       <body>
         {children}
-        <TanStackDevtools
-          config={{
-            position: "bottom-right",
-          }}
-          plugins={[
-            {
-              name: "Tanstack Router",
-              render: <TanStackRouterDevtoolsPanel />,
-            },
-          ]}
-        />
         <Scripts />
       </body>
     </html>

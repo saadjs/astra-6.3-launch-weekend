@@ -1,19 +1,25 @@
 import { createFileRoute } from "@tanstack/react-router"
-import { Button } from "@/components/ui/button"
+import { Dashboard } from "@/components/report/dashboard"
+import { validateFilters } from "@/data/report"
 
-export const Route = createFileRoute("/")({ component: App })
+export const Route = createFileRoute("/")({
+  validateSearch: validateFilters,
+  component: Report,
+})
 
-function App() {
+function Report() {
+  const filters = Route.useSearch()
+  const navigate = Route.useNavigate()
   return (
-    <div className="flex min-h-svh p-6">
-      <div className="flex max-w-md min-w-0 flex-col gap-4 text-sm leading-loose">
-        <div>
-          <h1 className="font-medium">Project ready!</h1>
-          <p>You may now add components and start building.</p>
-          <p>We&apos;ve already added the button component for you.</p>
-          <Button className="mt-2">Button</Button>
-        </div>
-      </div>
-    </div>
+    <Dashboard
+      filters={filters}
+      onChange={(next) => {
+        void navigate({
+          search: validateFilters({ ...filters, ...next }),
+          resetScroll: next.view !== undefined && next.view !== filters.view,
+          replace: next.view === undefined && next.day === undefined,
+        })
+      }}
+    />
   )
 }

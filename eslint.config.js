@@ -16,6 +16,15 @@ export default [
     },
   },
   {
-    ignores: ["eslint.config.js", ".prettierrc"],
+    ignores: [
+      "eslint.config.js",
+      ".prettierrc",
+      ".agents/**",
+      ".cloudflare/**",
+      ".tanstack/**",
+      "src/routeTree.gen.ts",
+      "test-results/**",
+      "playwright-report/**",
+    ],
   },
 ]

@@ -1,8 +1,8 @@
 {
-  "projectName": "start-app",
+  "projectName": "astra-6-3-weekend",
   "mode": "file-router",
   "typescript": true,
-  "packageManager": "pnpm",
+  "packageManager": "npm",
   "git": true,
   "install": true,
   "intent": false,

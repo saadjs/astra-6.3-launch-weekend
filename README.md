@@ -1,21 +1,27 @@
-# TanStack Start + shadcn/ui
+# [Flightlog](https://astra.saad.sh)
 
-This is a template for a new TanStack Start project with React, TypeScript, and shadcn/ui.
+An hourly report on GPT-6.3 Astra in Codex for December 11–13, 2026 (New York time). Explore commands, tool calls, token usage, and [estimated API costs](src/data/pricing.ts).
 
-## Adding components
+## Run locally
 
-To add components to your app, run the following command:
+The bundled snapshot works without transcripts or credentials. Use Node.js 22.23+, 24.22+, or 26.12+.
 
-```bash
-npx shadcn@latest add button
+```sh
+npm ci
+npm run dev
 ```
 
-This will place the ui components in the `components` directory.
+Open the URL printed by Vite. Run `npm test` for unit tests. For browser tests, run `npx playwright install chromium firefox webkit` once, then `npm run test:browser`.
 
-## Using components
+## Refresh the snapshot
 
-To use the components in your app, import them as follows:
+Run `npm run snapshot` to scan active and archived Codex chats in `~/.codex`, including chats without a project. Set `CODEX_HOME` to use another directory.
 
-```tsx
-import { Button } from "@/components/ui/button";
-```
+**Review [weekend.json](src/data/weekend.json) before publishing.** The public snapshot contains aggregate metrics, approved labels (including subcommands), and a timestamp. Prompts, free-form arguments, paths, and identifiers stay local.
+
+## Deploy to Cloudflare
+
+If you fork the project, replace `astra.saad.sh` in [site.ts](src/lib/site.ts). Check the target account with `npx cf auth whoami`.
+
+- `npm run cf:check` validates the build and simulates deployment.
+- `npm run deploy` publishes the current snapshot without rescanning transcripts.
